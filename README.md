@@ -1,8 +1,12 @@
 # Clinic Management System 🏥
 A modular Node.js/Express application for managing clinics, patients, medicine, and visits with role-based authentication and EJS-powered UI.
 
-Show Image Show Image Show Image Show Image Show Image Show Image
+> 🛠️ **Note:** This project was developed during my military service period without any internet access. I contributed to both the **frontend** and **backend** development, utilizing Bootstrap for the UI and LiteSQL for data management.
 
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express](https://img.shields.io/badge/-Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![EJS](https://img.shields.io/badge/-EJS-8C8C8C?style=for-the-badge&logo=ejs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white)
 ## 📋 Table of Contents
 - [Introduction](#-introduction)
 - [Tech Stack](#-tech-stack)
@@ -70,8 +74,8 @@ This is a monolithic Node.js application using Express. All features are organiz
 
 ### Installation
 ```bash
-git clone https://github.com/your-org/your-repo.git
-cd your-repo
+git clone https://github.com/YousifMHelal/cinic_management.git
+cd cinic_management
 npm install
 ```
 
@@ -89,12 +93,3 @@ npm run dev
 | `ADMIN_USERNAME` | ✅       | —       | Bootstrap admin username          |
 | `ADMIN_PASSWORD` | ✅       | —       | Bootstrap admin password          |
 | `JWT_SECRET`     | ✅       | —       | JWT signing secret                |
-
-## 🚢 Deployment
-No Dockerfile or cloud config found. Deploy by running `npm run serve` on your server. Ensure `DATABASE_URL` points to a writable location and environment variables are set.
-
-## 🤝 Contributing
-Fork, branch, and submit a pull request. Please follow conventional commit messages and add tests where possible.
-
-## 📄 License
-ISC
